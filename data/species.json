@@ -1,0 +1,110 @@
+{
+  "pipi": {
+    "name": "皮皮",
+    "type": "飞行",
+    "base_stats": {
+      "attack": 84,
+      "sp_attack": 78,
+      "defense": 80,
+      "sp_defense": 85,
+      "speed": 100,
+      "hp": 180
+    },
+    "resistances": {
+      "damage": {"critical": 0, "fixed": 0, "percentage": 0},
+      "status": {}
+    },
+    "soul_mark": {
+      "name": "灵羽",
+      "description": "攻击技能命中后，对仍存活的目标附加 10 点固定伤害。",
+      "triggers": [
+        {"phase": "after_attack_hit", "effect": "fixed_damage", "target": "enemy", "value": 10}
+      ]
+    },
+    "moves": ["boost", "tackle", "quick_hit", "wing_slap", "sky_break"]
+  },
+  "tide": {
+    "name": "潮鳍兽",
+    "type": "水",
+    "base_stats": {
+      "attack": 80,
+      "sp_attack": 95,
+      "defense": 85,
+      "sp_defense": 80,
+      "speed": 78,
+      "hp": 168
+    },
+    "resistances": {
+      "damage": {
+        "critical": 0,
+        "fixed": 0,
+        "percentage": 0
+      },
+      "status": {}
+    },
+    "soul_mark": null,
+    "moves": [
+      "wave",
+      "rush",
+      "guard",
+      "drain",
+      "ocean"
+    ]
+  },
+  "ember": {
+    "name": "焰尾狐",
+    "type": "火",
+    "base_stats": {
+      "attack": 85,
+      "sp_attack": 100,
+      "defense": 74,
+      "sp_defense": 75,
+      "speed": 96,
+      "hp": 150
+    },
+    "resistances": {
+      "damage": {
+        "critical": 0,
+        "fixed": 0,
+        "percentage": 0
+      },
+      "status": {}
+    },
+    "soul_mark": null,
+    "moves": [
+      "spark",
+      "rush",
+      "guard",
+      "drain",
+      "nova"
+    ]
+  },
+  "moss": {
+    "name": "苔甲鹿",
+    "type": "草",
+    "base_stats": {
+      "attack": 93,
+      "sp_attack": 76,
+      "defense": 98,
+      "sp_defense": 90,
+      "speed": 60,
+      "hp": 184
+    },
+    "resistances": {
+      "damage": {
+        "critical": 0,
+        "fixed": 0,
+        "percentage": 0
+      },
+      "status": {}
+    },
+    "soul_mark": null,
+    "moves": [
+      "leaf",
+      "rush",
+      "guard",
+      "drain",
+      "forest"
+    ]
+  }
+}

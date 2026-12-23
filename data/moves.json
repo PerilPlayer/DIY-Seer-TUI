@@ -1,0 +1,16 @@
+{
+  "boost":{"name":"提升","type":"普通","kind":"属性","power":0,"pp":10,"effect":"boost_all"},
+  "tackle":{"name":"撞击","type":"普通","kind":"物攻","power":35,"pp":35},
+  "quick_hit":{"name":"电光火石","type":"普通","kind":"物攻","power":40,"pp":30,"priority":1},
+  "wing_slap":{"name":"飞翼拍击","type":"飞行","kind":"物攻","power":60,"pp":35},
+  "sky_break":{"name":"乘风破空","type":"飞行","kind":"特攻","power":120,"pp":3,"accuracy":85},
+  "wave":{"name":"水流冲击","type":"水","kind":"特攻","power":62,"pp":12},
+  "spark":{"name":"焰火弹","type":"火","kind":"特攻","power":65,"pp":12},
+  "leaf":{"name":"飞叶斩","type":"草","kind":"物攻","power":65,"pp":12},
+  "rush":{"name":"疾速突袭","type":"普通","kind":"物攻","power":42,"pp":10,"priority":1},
+  "guard":{"name":"晶壁","type":"普通","kind":"防御","power":0,"pp":4,"priority":2,"effect":"shield"},
+  "drain":{"name":"汲取","type":"普通","kind":"特攻","power":48,"pp":6,"effect":"drain"},
+  "ocean":{"name":"沧海奔涌","type":"水","kind":"特攻","power":120,"pp":2},
+  "nova":{"name":"赤星爆裂","type":"火","kind":"特攻","power":120,"pp":2},
+  "forest":{"name":"万木破阵","type":"草","kind":"物攻","power":120,"pp":2}
+}
